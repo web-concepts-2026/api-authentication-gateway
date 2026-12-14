@@ -1,0 +1,54 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+.pnpm-store/
+
+# Environment variables (keep example files)
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Build outputs
+dist/
+build/
+out/
+*.tsbuildinfo
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Test coverage & caches
+coverage/
+.nyc_output/
+.npm/
+.eslintcache
+.stylelintcache
+.cache/
+.parcel-cache/
+.vite/
+.next/
+.nuxt/
+.turbo/
+
+# Runtime data & packages
+pids/
+*.pid
+*.seed
+*.pid.lock
+*.tgz
+.yarn-integrity
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
