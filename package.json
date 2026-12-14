@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "Fastify API",
   "main": "src/index.js",
+  "type": "module",
   "directories": {
     "test": "test"
   },
@@ -17,7 +18,6 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
   "bugs": {
     "url": "https://github.com/web-concepts-2026/api-authentication-gateway/issues"
   },
